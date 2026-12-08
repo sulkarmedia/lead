@@ -1,0 +1,13 @@
+# Pinned video skills. One line per repo:
+#   name | github repo | commit (reviewed) | license | skill folders to link (comma-separated, "." = repo root)
+# Only the listed folders are linked into ~/.claude/skills. Repo settings, hooks and plugins are never installed.
+remotion        | remotion-dev/skills                  | 95b307d6c8b2de01548b5c8f8a1e396c18c83bbd | Remotion license (see README) | skills/remotion-best-practices,skills/remotion-captions,skills/remotion-create,skills/remotion-docs,skills/remotion-elements,skills/remotion-interactivity,skills/remotion-markup,skills/remotion-multimedia,skills/remotion-render,skills/remotion-studio
+hyperframes     | heygen-com/hyperframes               | 5740353986a68cdd236783815f363c09fa76afb6 | Apache-2.0 | skills/hyperframes,skills/hyperframes-cli,skills/hyperframes-registry,skills/media-use,skills/reverse-any-video,skills/style-sampling,skills/remotion-to-hyperframes,skills/figma
+motion-graphics | charlie947/motion-graphics-skills    | 229022ebca76972e119e36ada23a1648d51665ab | MIT | skills/brand-intake,skills/motion-brief-writer,skills/motion-effects,skills/launch-video,skills/newsletter-promo,skills/animated-chart,skills/milestone-reveal,skills/loop-cover,skills/reel-export,skills/reference-to-motion,skills/title-sequence-3d,skills/vox-explainer,skills/motion-prompt-writer
+ghost-editor    | kurbaitaev/ghost-editor              | 68584c7f4eb73690bb9f5b63c4039149222f16fc | MIT | .
+shorts          | AgriciDaniel/claude-shorts           | a369fad9d84287edbb8fa3ab515f268e770f683b | MIT | (setup script)
+lottie          | diffusionstudio/lottie               | 3c72912fad543897f90045ed4d355813837927fc | MIT | skills/text-to-lottie
+manim           | adithya-s-k/manim_skill              | cef045011722d285692e3381d12d4d637da56e18 | MIT | skills/manim-composer,skills/manimce-best-practices
+explainroo      | vincentsch/explainroo                | 5dbd3af80c278d3646afd0da0a4e524032cf52d8 | MIT | skills/explainroo
+video-toolkit   | digitalsamba/agent-video-toolkit     | 9c1d36c7d919bc2eeff86af3a48c7c63bcfea13e | MIT | .claude/skills/elevenlabs,.claude/skills/playwright-recording,.claude/skills/video-design
+premiere        | hetpatel-11/Adobe_Premiere_Pro_MCP   | b644313abcd92b6bd0529dfa56542c314a580b8d | MIT | skills/premiere-pro-mcp  [only if Premiere Pro is installed]
